@@ -18,6 +18,4 @@ Dentre minhas principais experiências e competências técnicas, destacam-se:
 
 Além da minha atuação profissional, participei de projetos voluntários, hackathons e competições de tecnologia, experiências que contribuíram para o desenvolvimento da minha criatividade, capacidade de resolução de problemas e trabalho em equipe.
 
-GitHub: https://github.com/mactavishkkk
-
 Linkedin: https://www.linkedin.com/in/isa%C3%ADas-leite-2048551a3/
